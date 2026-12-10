@@ -3,7 +3,7 @@
 # Run against the local compose stack (default Docker context, not Docker Desktop):
 #   docker run --rm --network host -v "$PWD/flood-thin-slice/data:/app/flood-thin-slice/data" mregan4/thin-slice
 # Every connection setting is an environment variable; see the top of load_all.py.
-FROM python:3.12-slim
+FROM python:3.13-slim
 # rasterio's wheel needs libexpat, which the slim image leaves out
 RUN apt-get update && apt-get install -y --no-install-recommends libexpat1 && rm -rf /var/lib/apt/lists/*
 ENV PYTHONUNBUFFERED=1 \
