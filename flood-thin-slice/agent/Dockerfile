@@ -4,7 +4,7 @@
 # Run against the local compose stack:
 #   docker run --rm --network host mregan4/flood-agent
 # Same env vars as load_all.py (DB_URL, KAFKA, KAFKA_TOPIC, KAFKA_SASL_*); see the top of flood_agent.py.
-FROM python:3.12-slim
+FROM python:3.13-slim
 ENV PYTHONUNBUFFERED=1 PIP_DISABLE_PIP_VERSION_CHECK=1
 WORKDIR /app
 COPY requirements.txt .
